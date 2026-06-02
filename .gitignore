@@ -1,0 +1,38 @@
+# ── Audio files (large, not code) ──
+*.wav
+dataset/
+
+# ── Generated server files ──
+voxmate_server/static/audio/
+voxmate_server/static/cache/
+voxmate_server/server.log
+
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ── macOS ──
+.DS_Store
+*.xcuserdata
+DerivedData/
+
+# ── IDE / Tools ──
+.claude/
+memory/
+.vscode/
+
+# ── Secrets ──
+start_services.bat
+
+# ── Temp files ──
+_*.json
+_*.wav
+_*.bat
+
+# ── Model checkpoints (external, large) ──
+checkpoints/
+index-tts-checkpoints-v1/
+index-tts-checkpoints-v2/

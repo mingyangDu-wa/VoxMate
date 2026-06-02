@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>VoxMate uses speech recognition to convert your voice to text for chatting.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>VoxMate needs microphone access to record your voice messages.</string>
+</dict>
+</plist>
